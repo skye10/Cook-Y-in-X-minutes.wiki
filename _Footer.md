@@ -1,1 +1,1 @@
-The Recipe Book
+The KISS Recipe Book
