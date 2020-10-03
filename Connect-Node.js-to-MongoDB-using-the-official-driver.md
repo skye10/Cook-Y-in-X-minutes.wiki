@@ -14,7 +14,7 @@ You want to connect Node.js to MongoDB using the official driver.
 
 ### Solution
 
-Start MongoDB on your machine. We will assume it is serving on `localhost:27017`, the default port. Create a file called `app.js` with the following code:
+[Start MongoDB](https://github.com/skye10/Cook-Y-in-X-minutes/wiki/Start-and-stop-MongoDB-on-OSX) on your machine. We will assume it is serving on `localhost:27017`, the default port. Create a file called `app.js` with the following code:
 
 ```
 // File app.js
